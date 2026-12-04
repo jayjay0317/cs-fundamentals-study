@@ -3,3 +3,6 @@
 *.db-journal
 *.db-wal
 *.db-shm
+
+# Course-provided datasets
+databases/exercises/03-writing/mfa.csv

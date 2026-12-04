@@ -6,6 +6,10 @@
 
 The number of instances of one entity that can be associated with an instance of another entity in a relationship.
 
+### Cascading Delete
+
+A foreign key action that automatically deletes referencing rows when the referenced row is deleted.
+
 ### Composite Primary Key
 
 A primary key consisting of two or more columns whose combined values uniquely identify each row.
@@ -58,11 +62,21 @@ The process of organizing data into related tables to reduce unnecessary redunda
 
 A column or combination of columns that uniquely identifies each record in a table and cannot contain NULL values under the relational model.
 
+## R
+
+### Referential Integrity
+
+A property that ensures foreign key values correctly reference existing keys in related tables or are NULL when permitted.
+
 ## S
 
 ### Schema
 
 The defined structure of a database, including its tables, columns, data types, constraints, and relationships.
+
+### Soft Deletion
+
+A technique that marks a record as deleted without physically removing it from the database.
 
 ### SQLite
 
@@ -73,6 +87,10 @@ A lightweight, embedded relational database engine that does not require a separ
 In SQLite, the actual category of data associated with an individual stored value.
 
 ## T
+
+### Trigger
+
+A database object that automatically executes specified actions in response to a database event.
 
 ### Type Affinity
 
